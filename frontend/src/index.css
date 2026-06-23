@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrollbar for dark backgrounds */
+* {
+  scrollbar-color: #374151 transparent;
+  scrollbar-width: thin;
+}
